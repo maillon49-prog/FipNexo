@@ -62,7 +62,7 @@ async function buscarCarro() {
 
     try {
         const resposta = await fetch(
-            `http://localhost:3000/carros?modelo=${palavraChave}`
+            `/carros?modelo=${encodeURIComponent(palavraChave)}`
         );
 
         if (!resposta.ok) {
@@ -93,7 +93,7 @@ async function buscarCarro() {
 async function buscarPreco(codigo, local) {
     try {
         const resposta = await fetch(
-            `http://localhost:3000/precos?codigo=${codigo}`
+            `/precos?codigo=${encodeURIComponent(codigo)}`
         );
 
         if (!resposta.ok) {
