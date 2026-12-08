@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>CarFlow</title>
+</head>
+<body>
+    <div>
+    <h1>FipNexo</h1>
+
+    <label for="tipoPesquisa">Escolha o tipo de pesquisa</label>
+    <select id="tipoPesquisa">
+        <option value="modelo">Pesquisar por carro</option>
+        <option value="marca">Pesquisar por marca</option>
+    </select>
+
+    <input class="barraPesquisaCss" id="barraPesquisa" type="text" placeholder="Pesquisa">
+    <button id="pesquisar">🔍</button>
+
+    </div>
+
+    <div class="resultadoCss">
+        <p id="nomeCarro"></p>
+
+    </div>
+    
+</body>
+<script type="module" src="main.js"></script>
+</html>
