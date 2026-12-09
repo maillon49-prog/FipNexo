@@ -1,5 +1,5 @@
 /* ============================================================
-   FIBNEXO | Design system v2.0
+   FIPNEXO | Design system v2.0
    Consulta de veiculos e precos FIPE
    ------------------------------------------------------------
    Mantem os seletores do HTML e do main.js existentes.
@@ -165,7 +165,7 @@ h1::after {
     pointer-events: none;
 }
 
-label[for="tipoPesquisa"] {
+label[for="tipoVeiculo"] {
     grid-column: 1 / -1;
     margin-bottom: -0.3rem;
     color: #344760;
@@ -174,7 +174,7 @@ label[for="tipoPesquisa"] {
     letter-spacing: 0.025em;
 }
 
-#tipoPesquisa,
+#tipoVeiculo,
 .barraPesquisaCss,
 #pesquisar,
 .verValoresCss {
@@ -183,7 +183,7 @@ label[for="tipoPesquisa"] {
     border-radius: 0.875rem;
 }
 
-#tipoPesquisa,
+#tipoVeiculo,
 .barraPesquisaCss {
     width: 100%;
     min-width: 0;
@@ -194,7 +194,7 @@ label[for="tipoPesquisa"] {
     transition: border-color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
 }
 
-#tipoPesquisa {
+#tipoVeiculo {
     grid-column: 1 / -1;
     cursor: pointer;
 }
@@ -208,7 +208,7 @@ label[for="tipoPesquisa"] {
     opacity: 1;
 }
 
-#tipoPesquisa:focus,
+#tipoVeiculo:focus,
 .barraPesquisaCss:focus {
     border-color: #80aee6;
     outline: 0;
@@ -561,7 +561,7 @@ details[open] > .verValoresCss::after {
     font-weight: 650;
 }
 
-#tipoPesquisa:focus-visible,
+#tipoVeiculo:focus-visible,
 .barraPesquisaCss:focus-visible,
 #pesquisar:focus-visible,
 .verValoresCss:focus-visible {
@@ -570,7 +570,7 @@ details[open] > .verValoresCss::after {
 }
 
 @media (hover: hover) {
-    #tipoPesquisa:hover,
+    #tipoVeiculo:hover,
     .barraPesquisaCss:hover {
         border-color: #9ab7d9;
         background: #ffffff;
@@ -610,7 +610,7 @@ details[open] > .verValoresCss::after {
         gap: 0.95rem;
     }
 
-    #tipoPesquisa {
+    #tipoVeiculo {
         grid-column: 1;
     }
 }
