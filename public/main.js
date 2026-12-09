@@ -55,14 +55,16 @@ function mostrarValor(precos, local) {
 ========================================== */
 
 // Pesquisa os veículos pelo nome do modelo.
-async function buscarCarro() {
+async function buscarVeiculo() {
+    const tipoVeiculo = document.getElementById("tipoVeiculo").value.trim();
     nomeCarro.textContent = "Pesquisando . . .";
+
 
     const palavraChave = barraPesquisa.value.trim();
 
     try {
         const resposta = await fetch(
-            `/carros?modelo=${encodeURIComponent(palavraChave)}`
+            `/carros?modelo=${encodeURIComponent(palavraChave)}&tipo=${tipoVeiculo}`
         );
 
         if (!resposta.ok) {
@@ -119,7 +121,7 @@ async function buscarPreco(codigo, local) {
 ========================================== */
 
 // Executa a pesquisa ao clicar no botão Buscar.
-pesquisar.addEventListener("click", buscarCarro);
+pesquisar.addEventListener("click", buscarVeiculo);
 
 
 // Consulta os preços ao clicar em Ver valores.

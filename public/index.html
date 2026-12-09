@@ -4,16 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-    <title>CarFlow</title>
+    <title>FipNexo</title>
 </head>
 <body>
     <div>
     <h1>FipNexo</h1>
 
-    <label for="tipoPesquisa">Escolha o tipo de pesquisa</label>
-    <select id="tipoPesquisa">
-        <option value="modelo">Pesquisar por carro</option>
-        <option value="marca">Pesquisar por marca</option>
+    <label for="tipoVeiculo">Escolha o tipo de pesquisa</label>
+    <select id="tipoVeiculo">
+        <option value="carro">Pesquisar por carro</option>
+        <option value="moto">Pesquisar por moto</option>
+        <option value="caminhao">Pesquisar por caminhao</option>
     </select>
 
     <input class="barraPesquisaCss" id="barraPesquisa" type="text" placeholder="Pesquisa">
@@ -22,7 +23,7 @@
     </div>
 
     <div class="resultadoCss">
-        <p id="nomeCarro"></p>
+        <div id="nomeCarro"></div>
 
     </div>
     

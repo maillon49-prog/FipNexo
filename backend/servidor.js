@@ -28,6 +28,7 @@ app.use(express.static(
 // Pesquisa carros pelo nome do modelo.
 app.get("/carros", async (req, res) => {
     const palavraChaveModelo = req.query.modelo;
+    const tipoVeiculo =req.query.tipo
 
     // Verifica se o usuário digitou algo.
     if (!palavraChaveModelo || !palavraChaveModelo.trim()) {
@@ -38,7 +39,7 @@ app.get("/carros", async (req, res) => {
 
     // Consulta os modelos na API Preço FIPE.
     const pedido = await fetch(
-        `https://precofipe.com/v1/veiculos?modelo=${encodeURIComponent(palavraChaveModelo)}&tipo=carro&limit=20`
+        `https://precofipe.com/v1/veiculos?modelo=${encodeURIComponent(palavraChaveModelo)}&tipo=${tipoVeiculo}&limit=20`
     );
 
     const pedidoJson = await pedido.json();
@@ -46,7 +47,7 @@ app.get("/carros", async (req, res) => {
     // Verifica se encontrou veículos.
     if (pedidoJson.resultados.length === 0) {
         return res.json({
-            resultado: "Nenhum carro encontrado!"
+            resultado: "Nenhum veículo encontrado!"
         });
     }
 
